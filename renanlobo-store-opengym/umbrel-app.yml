@@ -11,6 +11,7 @@ website: https://github.com/DuarteSantos8/openGym
 repo: https://github.com/DuarteSantos8/openGym
 support: https://github.com/DuarteSantos8/openGym/issues
 port: 8080
+icon: https://raw.githubusercontent.com/renanloboapp/umbrel-opengym-store/main/renanlobo-store-opengym/icon.svg
 gallery: []
 releaseNotes: ""
 dependencies: []
