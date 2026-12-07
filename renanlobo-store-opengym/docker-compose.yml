@@ -3,7 +3,7 @@ version: "3.7"
 services:
   app_proxy:
     environment:
-      APP_HOST: opengym_web_1
+      APP_HOST: renanlobo-store-opengym_web_1
       APP_PORT: 80
 
   api:
